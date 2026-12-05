@@ -12,6 +12,7 @@ Building AI agent tooling, developer workflows, full-stack knowledge tools, and 
 
 ---
 
+<!--
 ### Featured Projects
 
 | Project | Description | Stack |
@@ -24,8 +25,7 @@ Building AI agent tooling, developer workflows, full-stack knowledge tools, and 
 | [**llm_robot**](https://github.com/Jafekin/llm_robot) | 基于大语言模型（LLM）与 ROS 的机器人任务规划智能体 | `Python` `ROS` `LLM` `Robotics` |
 | [**Ascend_YOLOv8Lite**](https://github.com/Jafekin/Ascend_YOLOv8Lite) | 基于 YOLOv8 改进的轻量化海洋小目标检测模型与华为昇腾（Ascend）部署方案 | `Python` `PyTorch` `YOLOv8` `Ascend` |
 | [**pcl_menu_config**](https://github.com/Jafekin/pcl_menu_config) | PCL2 (Plain Craft Launcher 2) Minecraft 启动器自定义主页配置（`Custom.xaml`） | `XAML` `Minecraft` `PCL2` |
-
----
+-->
 
 ### Tech Stack
 
