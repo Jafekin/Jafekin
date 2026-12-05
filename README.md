@@ -6,7 +6,7 @@ Building AI agent tooling, developer workflows, full-stack knowledge tools, and 
 
 > *Hope everyone gets better.*
 
-[![Blog](https://img.shields.io/badge/Blog-jafekin.xyz-111111?style=flat-square&logo=astro&logoColor=white)](https://jafekin.xyz/)
+[![Blog](https://img.shields.io/badge/Blog-kb.jafekin.xyz-111111?style=flat-square&logo=astro&logoColor=white)](https://kb.jafekin.xyz/)
 [![Email](https://img.shields.io/badge/Email-jafekin0831%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jafekin0831@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/Jafekin?style=flat-square&label=Followers&color=1F2937)](https://github.com/Jafekin?tab=followers)
 
