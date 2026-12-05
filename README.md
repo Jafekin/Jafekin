@@ -1,11 +1,13 @@
 # Hi, I'm Jiahui Chen (Jafekin) 👋
 
-CS student at **Dalian University of Technology (大连理工大学)** — building AI agent tooling, developer workflows, full-stack knowledge tools, and embedded/robotics systems.
+M.Eng. student in **Computer Technology** at **Beihang University (北京航空航天大学)** · B.Eng. in **Software Engineering** from **Dalian University of Technology (大连理工大学)**.
+
+Building AI agent tooling, developer workflows, full-stack knowledge tools, and embedded/robotics systems.
 
 > *Hope everyone gets better.*
 
 [![Blog](https://img.shields.io/badge/Blog-jafekin.xyz-111111?style=flat-square&logo=astro&logoColor=white)](https://jafekin.xyz/)
-[![Email](https://img.shields.io/badge/Email-1946847867%40mail.dlut.edu.cn-2563EB?style=flat-square&logo=maildotru&logoColor=white)](mailto:1946847867@mail.dlut.edu.cn)
+[![Email](https://img.shields.io/badge/Email-jafekin0831%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jafekin0831@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/Jafekin?style=flat-square&label=Followers&color=1F2937)](https://github.com/Jafekin?tab=followers)
 
 ---
